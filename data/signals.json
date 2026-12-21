@@ -858,7 +858,7 @@
       "recommendation": "Vendre",
       "score": 22,
       "premium": true,
-      "updated": "2026-12-20T21:18:27.284Z",
+      "updated": "2026-12-21T00:59:37.827Z",
       "confidence": "Bonne",
       "audit": [
         "Death cross (sma50 < sma200)",
@@ -5818,7 +5818,7 @@
       "recommendation": "Conserver",
       "score": 38,
       "premium": false,
-      "updated": "2026-12-20T17:09:27.566Z",
+      "updated": "2026-12-21T00:59:38.405Z",
       "confidence": "Faible",
       "audit": [
         "Death cross (sma50 < sma200)",
