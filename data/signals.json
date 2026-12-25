@@ -302,15 +302,8 @@
       "name": "Polkadot",
       "symbol": "DOT",
       "type": "cryptomonnaie",
-      "price": 0.5848,
+      "price": 0.557,
       "history": [
-        1.229,
-        1.167,
-        1.182,
-        1.328,
-        1.335,
-        1.272,
-        1.241,
         1.282,
         1.279,
         1.273,
@@ -553,50 +546,54 @@
         0.5338,
         0.5339,
         0.5702,
-        0.5848
+        0.5835,
+        0.5954,
+        0.5822,
+        0.5512,
+        0.5588,
+        0.559,
+        0.5585,
+        0.557
       ],
       "recommendation": "Vendre",
-      "score": 34,
+      "score": 22,
       "premium": true,
-      "updated": "2026-12-18T04:44:39.166Z",
-      "confidence": "Faible",
+      "updated": "2026-12-25T05:20:07.300Z",
+      "confidence": "Bonne",
       "audit": [
         "Death cross (sma50 < sma200)",
-        "Momentum haussier",
-        "RSI suracheté",
+        "Momentum baissier",
         "MACD négatif",
-        "Tendance forte (ADX>25)",
+        "Tendance faible (ADX<25)",
         "Volatilité élevée",
-        "Stochastique suracheté",
         "Cours sous VWAP",
-        "Risqué pour peu de rendement",
-        "Signaux contradictoires : fiabilité réduite"
+        "Risqué pour peu de rendement"
       ],
       "indicators": {
-        "rsi": 75.76374745417509,
-        "macd": -0.042438317431240824,
+        "rsi": 54.28392745465917,
+        "macd": -0.024352290805979115,
         "bollinger": {
-          "middle": 0.5661099999999999,
-          "upper": 0.6709797458755382,
-          "lower": 0.4612402541244615
+          "middle": 0.550515,
+          "upper": 0.5904943584240667,
+          "lower": 0.5105356415759332
         },
-        "sma50": 0.7015940000000002,
-        "sma200": 0.8948890000000003,
-        "ema20": 0.5792299943056124,
-        "adx": 51.52749490835018,
-        "atr": 0.03342142857142858,
-        "stochastic": 94.6848899012908,
-        "vwap": 0.5861069698693115,
-        "momentum": 0.04149999999999998,
-        "sharpe": 4.311254165495612
+        "sma50": 0.6487600000000002,
+        "sma200": 0.8794330000000004,
+        "ema20": 0.5714743307225777,
+        "adx": 8.567854909318342,
+        "atr": 0.0328,
+        "stochastic": 44.81955762514558,
+        "vwap": 0.5649038090951705,
+        "momentum": -0.026499999999999968,
+        "sharpe": 4.148764982506176
       },
       "predictions": {
-        "day1": 0.74,
-        "day3": 0.74,
-        "day7": 0.73,
+        "day1": 0.71,
+        "day3": 0.71,
+        "day7": 0.7,
         "confidence": "Bonne"
       },
-      "performance30j": -18.15
+      "performance30j": -17.13
     }
   ],
   "conservation": [
@@ -5561,9 +5558,8 @@
       "name": "Bitcoin",
       "symbol": "BTC",
       "type": "cryptomonnaie",
-      "price": 46985.17,
+      "price": 49320.68,
       "history": [
-        73823.14,
         75864.86,
         76348.58,
         78208.52,
@@ -5812,12 +5808,13 @@
         44995.99,
         47976.41,
         47002.85,
-        46985.17
+        49181.35,
+        49320.68
       ],
       "recommendation": "Conserver",
       "score": 38,
       "premium": true,
-      "updated": "2026-12-24T23:22:30.419Z",
+      "updated": "2026-12-25T05:20:06.410Z",
       "confidence": "Faible",
       "audit": [
         "Death cross (sma50 < sma200)",
@@ -5825,35 +5822,36 @@
         "MACD négatif",
         "Tendance faible (ADX<25)",
         "Volatilité élevée",
-        "Cours sous VWAP",
+        "Stochastique suracheté",
+        "Cours au-dessus VWAP",
         "Risqué pour peu de rendement",
         "Signaux contradictoires : fiabilité réduite"
       ],
       "indicators": {
-        "rsi": 50.37652990870062,
-        "macd": -2932.1964819836285,
+        "rsi": 57.60883152000613,
+        "macd": -2382.3781261039912,
         "bollinger": {
-          "middle": 46416.292,
-          "upper": 49659.02280106629,
-          "lower": 43173.56119893371
+          "middle": 46841.062000000005,
+          "upper": 50102.97656337287,
+          "lower": 43579.14743662714
         },
-        "sma50": 57084.71580000003,
-        "sma200": 68498.50839999999,
-        "ema20": 48277.680772701075,
-        "adx": 0.7530598174012368,
-        "atr": 2185.6114285714307,
-        "stochastic": 64.32865248226948,
-        "vwap": 48773.19892374248,
-        "momentum": 2214.3199999999997,
-        "sharpe": 6.435938340140081
+        "sma50": 56595.67180000003,
+        "sma200": 68440.77779999998,
+        "ema20": 48566.254032452714,
+        "adx": 15.217663040012258,
+        "atr": 2287.6642857142874,
+        "stochastic": 91.89959190989113,
+        "vwap": 48449.35319272741,
+        "momentum": 3624.029999999999,
+        "sharpe": 6.393946946442322
       },
       "predictions": {
-        "day1": 64907.88,
-        "day3": 64827.36,
-        "day7": 64666.33,
+        "day1": 64643.85,
+        "day3": 64560.55,
+        "day7": 64393.95,
         "confidence": "Bonne"
       },
-      "performance30j": -22.19
+      "performance30j": -18.47
     }
   ]
 }
