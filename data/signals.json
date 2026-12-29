@@ -5556,9 +5556,8 @@
       "name": "Bitcoin",
       "symbol": "BTC",
       "type": "cryptomonnaie",
-      "price": 48835.42,
+      "price": 48973.5,
       "history": [
-        78281.32,
         77461.8,
         77650.72,
         78673.83,
@@ -5807,48 +5806,49 @@
         49873.28,
         49303.86,
         49249.08,
-        48835.42
+        48964.52,
+        48973.5
       ],
       "recommendation": "Conserver",
-      "score": 39,
+      "score": 42,
       "premium": true,
-      "updated": "2026-12-28T18:46:54.860Z",
+      "updated": "2026-12-29T02:14:32.549Z",
       "confidence": "Faible",
       "audit": [
         "Death cross (sma50 < sma200)",
         "Momentum haussier",
         "MACD négatif",
-        "Tendance faible (ADX<25)",
+        "Tendance forte (ADX>25)",
         "Volatilité élevée",
         "Cours au-dessus VWAP",
         "Risqué pour peu de rendement",
         "Signaux contradictoires : fiabilité réduite"
       ],
       "indicators": {
-        "rsi": 60.65978620950597,
-        "macd": -1576.285677805834,
+        "rsi": 68.0615688320564,
+        "macd": -1389.1777262810065,
         "bollinger": {
-          "middle": 47184.45,
-          "upper": 50899.80000207517,
-          "lower": 43469.09999792482
+          "middle": 47117.6305,
+          "upper": 50638.46698677115,
+          "lower": 43596.79401322885
         },
-        "sma50": 55029.709400000014,
-        "sma200": 68246.98919999997,
-        "ema20": 48747.20969440993,
-        "adx": 21.319572419011937,
-        "atr": 2209.1000000000013,
-        "stochastic": 77.57458393722517,
-        "vwap": 47972.34578061298,
-        "momentum": 3839.4300000000003,
-        "sharpe": 6.250289025457865
+        "sma50": 54506.57580000002,
+        "sma200": 68174.81004999997,
+        "ema20": 48779.88541512637,
+        "adx": 36.123137664112804,
+        "atr": 2146.8435714285724,
+        "stochastic": 79.25207712483886,
+        "vwap": 47844.78281743134,
+        "momentum": 997.0899999999965,
+        "sharpe": 6.206010597269171
       },
       "predictions": {
-        "day1": 63833.15,
-        "day3": 63742.18,
-        "day7": 63560.26,
+        "day1": 63576.88,
+        "day3": 63483.7,
+        "day7": 63297.32,
         "confidence": "Bonne"
       },
-      "performance30j": -18.52
+      "performance30j": -17.75
     }
   ]
 }
